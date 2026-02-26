@@ -1,0 +1,20 @@
+[
+  {
+    "id": "1",
+    "title": "AI trend 2026 big update",
+    "summary": "New AI innovation is trending today.",
+    "imageUrl": "https://picsum.photos/800/500?1",
+    "category": "Technology",
+    "sourceName": "YotaNews",
+    "publishedAt": "2026-02-26T10:00:00Z"
+  },
+  {
+    "id": "2",
+    "title": "Sports trending worldwide",
+    "summary": "Major football match highlights today.",
+    "imageUrl": "https://picsum.photos/800/500?2",
+    "category": "Sports",
+    "sourceName": "YotaNews",
+    "publishedAt": "2026-02-26T11:00:00Z"
+  }
+]
